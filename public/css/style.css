@@ -1,0 +1,66 @@
+/* -------------------------
+   Estilos generales
+-------------------------- */
+body {
+  background: #fafafa;
+}
+
+/* -------------------------
+   Página de inicio (index.html)
+-------------------------- */
+.hero {
+  padding: 80px 0;
+}
+
+/* -------------------------
+   Listado de libros (libros.html)
+-------------------------- */
+.book-card {
+  transition: background 0.2s;
+}
+
+.book-card:hover {
+  background: #f2f2f2;
+}
+
+.thumb {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-right: 15px;
+}
+
+/* -------------------------
+   Detalle del libro (detalle.html)
+-------------------------- */
+.content {
+  max-width: 900px;
+}
+
+.cover {
+  width: 230px;
+  height: 330px;
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* -------------------------
+   Navegación: hover y activo
+-------------------------- */
+.navbar-nav .nav-link {
+  border-radius: 6px;
+  margin: 0 6px;
+  padding: 6px 12px;
+  transition: background 0.2s, color 0.2s;
+}
+
+.navbar-nav .nav-link:hover {
+  background-color: #f2f2f2; /* Fondo al pasar el ratón */
+  color: #000; /* Opcional: cambiar color del texto */
+}
+
+.navbar-nav .nav-link.active {
+  font-weight: 600; /* Resaltar un poco */
+}
